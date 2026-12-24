@@ -1,0 +1,51 @@
+# Lucas Daniel de Melo Borges
+
+> Lucas Daniel de Melo Borges é Analista de Dados Sênior em Belo Horizonte, Minas Gerais, Brasil, especializado em analytics, ciência de dados e engenharia de dados, com SQL, Python, Power BI, dbt e GCP (Google Cloud Platform / BigQuery).
+
+Cargo formal: Analista de Processos Sênior na MRV&CO, com escopo sênior de dados no PMO (Núcleo de Processos e Resultados da Diretoria de Produtos e Projetos), ponto focal de performance da Diretoria e referência técnica em governança de dados e arquitetura de soluções analíticas.
+
+Trabalha com dados de ponta a ponta: arquitetura e pipelines, modelagem e análise, e apresentação de resultados para a liderança decidir.
+
+## Resultados em destaque
+
+- Arquitetura de dados e pipelines do RPA de cadastro de unidades no CRM: tempo de registro de 11h para 2h, com eliminação de tarefas humanas.
+- Modelo estatístico de priorização de projetos: cobertura do planejamento de 51,7% para 70,4% em validação.
+- BI Orçamentário (CAPEX de TI) na Energisa: atualização do dashboard de 20 para 5 minutos; sustentação e evolução após a reestruturação.
+- Encautech Jr. (empresa júnior): faturamento cresceu de R$ 2 mil para R$ 20 mil ao longo dos cargos de Diretor de Projetos e Presidente.
+
+## Experiência
+
+- MRV&CO — Analista de Processos Sênior (escopo sênior de dados), mar/2025–atual.
+- Grupo Energisa — Analista de Dados Pleno, abr/2024–mar/2025.
+- CeDRI / Universidade Politécnica de Bragança (Portugal) — Pesquisador, projeto iSafety, nov/2022–mar/2024. Modelo de machine learning para previsão de acidentes de trabalho no varejo, 80% de Recall médio.
+- Grupo Energisa — Estagiário de Análise de Dados, ago/2021–ago/2022.
+- Carto Solar — Estagiário de Projetos de Eficiência Energética, mar/2020–jun/2021.
+- Encautech Júnior Consultoria — Consultor (set/2019–jun/2020), Diretor de Projetos (jun/2020–jun/2021) e Presidente (jun/2021–jun/2022).
+
+## Formação
+
+- Pós-graduação em Gestão de Projetos e Negócios em Tecnologia da Informação — IFRJ (em andamento, conclusão prevista dez/2026).
+- Mestrado em Engenharia Industrial — Universidade Politécnica de Bragança (UPB).
+- Bacharelado em Engenharia de Controle e Automação — UFCIMG.
+
+## Idiomas
+
+- Inglês intermediário (certificado TOEFL ITP).
+
+## Links
+
+- Currículo: https://ldmelo.github.io/
+- LinkedIn: https://www.linkedin.com/in/ldmelo/
+- GitHub: https://github.com/ldmelo
+- E-mail: ldmelo.borges@gmail.com
+
+## Projetos
+
+- HTML to PPT: https://github.com/ldmelo/html-to-ppt — extensão de navegador que exporta apresentações HTML para PowerPoint editável.
+
+## Publicações
+
+- Effect of weather conditions and transactions records on work accidents in the retail sector: https://link.springer.com/chapter/10.1007/978-3-031-53025-8_3
+- Correlating Sales Amount with Employee Job Satisfaction in the Retail Sector: http://hdl.handle.net/10198/28843
+- Planetary Gear Train for Dragster Robot: https://doi.org/10.1007/978-981-97-1814-6_53
+- PI Control Applied to a Small-Scale Thermal System with Heating and Cooling Sources: https://doi.org/10.1109/ICCC54292.2022.9805890

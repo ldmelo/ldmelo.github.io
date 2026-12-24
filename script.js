@@ -19,8 +19,8 @@
   const btnExportSimplified = document.getElementById('btn-export-simplified');
 
   const titles = {
-    pt: 'Lucas Daniel de Melo Borges - Currículo',
-    en: 'Lucas Daniel de Melo Borges - Resume'
+    pt: 'Lucas Daniel de Melo Borges | Analista de Dados Sênior | Belo Horizonte',
+    en: 'Lucas Daniel de Melo Borges | Senior Data Analyst | Belo Horizonte'
   };
 
   /**
