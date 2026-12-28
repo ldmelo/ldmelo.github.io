@@ -1514,3 +1514,14 @@ ul li::before {
     margin-right: 0.35rem !important;
   }
 }
+
+.sub-timeline { list-style:none; margin:0.4rem 0 0 0.35rem; padding:0 0 0 1rem; border-left:2px solid #bfdbfe; }
+.sub-timeline li { position:relative; margin:0 0 0.65rem 0; font-size:13.5px; line-height:1.5; color:#334155; }
+.sub-timeline li::before { content:""; position:absolute; left:-1.38rem; top:0.38rem; width:9px; height:9px; border-radius:50%; background:#0078D7; box-shadow:0 0 0 3px #dbeafe; }
+.sub-timeline .sub-role { font-weight:700; color:#0f172a; }
+.sub-timeline .sub-period { color:#64748b; font-size:12.2px; }
+
+.curriculum-bullets { list-style:none; padding-left:0; }
+.curriculum-bullets li { padding-left:0; }
+.curriculum-bullets li::before { content:none; }
+.sub-timeline li::before { width:7px; height:7px; left:-1.31rem; box-shadow:0 0 0 2px #dbeafe; }

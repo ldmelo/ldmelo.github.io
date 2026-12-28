@@ -10,7 +10,7 @@ Trabalha com dados de ponta a ponta: arquitetura e pipelines, modelagem e análi
 
 - Arquitetura de dados e pipelines do RPA de cadastro de unidades no CRM: tempo de registro de 11h para 2h, com eliminação de tarefas humanas.
 - Modelo estatístico de priorização de projetos: cobertura do planejamento de 51,7% para 70,4% em validação.
-- BI Orçamentário (CAPEX de TI) na Energisa: atualização do dashboard de 20 para 5 minutos; sustentação e evolução após a reestruturação.
+- BI Orçamentário (CAPEX de TI) na Energisa: atualização do dashboard de 45 para 5 minutos; sustentação e evolução após a reestruturação.
 - Encautech Jr. (empresa júnior): faturamento cresceu de R$ 2 mil para R$ 20 mil ao longo dos cargos de Diretor de Projetos e Presidente.
 
 ## Experiência
