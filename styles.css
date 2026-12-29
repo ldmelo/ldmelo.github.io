@@ -1525,3 +1525,131 @@ ul li::before {
 .curriculum-bullets li { padding-left:0; }
 .curriculum-bullets li::before { content:none; }
 .sub-timeline li::before { width:7px; height:7px; left:-1.31rem; box-shadow:0 0 0 2px #dbeafe; }
+
+/* Print export fixes: flat project, flat Encautech roles, max 2 pages */
+@page { margin: 6mm 8mm 6mm 8mm; }
+@media print {
+  body { font-size: 8.8pt; line-height: 1.22; }
+  h2 { font-size: 10.5pt; }
+  h3 { font-size: 9.4pt; margin: 0.22rem 0 0.02rem 0; }
+  p { margin: 0.08rem 0; }
+  .summary { font-size: 9pt; line-height: 1.26; }
+  ul { margin: 0.08rem 0 0.18rem 0; }
+  ul li { margin: 0 0 0.08rem 0.5rem; line-height: 1.22; font-size: 8.8pt; }
+  .subcard, .subcard.subcard-compact {
+    border: none !important; background: transparent !important;
+    box-shadow: none !important; border-radius: 0 !important;
+    padding: 0 !important; margin: 0 0 0.15rem 0.6rem !important;
+  }
+  .subcard-title { font-size: 9.4pt !important; }
+  .subcard-desc { font-size: 8.8pt !important; line-height: 1.22 !important; margin: 0.05rem 0 !important; }
+  .sub-timeline {
+    border-left: none !important; padding: 0 !important;
+    margin: 0.1rem 0 0.1rem 0.6rem !important; list-style: none !important;
+  }
+  .sub-timeline li {
+    margin: 0 0 0.18rem 0 !important; padding-left: 0 !important;
+    font-size: 8.8pt !important; line-height: 1.22 !important; color: #111111 !important;
+  }
+  .sub-timeline li::before { content: none !important; display: none !important; }
+  body.print-mode-simplified .profile-card { padding-bottom: 0.2rem !important; margin-bottom: 0.25rem !important; }
+  body.print-mode-simplified .profile-text h1 { font-size: 15pt !important; }
+  body.print-mode-simplified .resume-card { margin-bottom: 0.28rem !important; }
+  body.print-mode-simplified .section-header { margin-bottom: 0.14rem !important; }
+  body.print-mode-simplified .timeline-item { margin-bottom: 0.22rem !important; }
+  body.print-mode-simplified .timeline-title { font-size: 9.4pt !important; }
+  body.print-mode-simplified .timeline-org { font-size: 9pt !important; }
+  body.print-mode-simplified .timeline-period { font-size: 8.5pt !important; margin-bottom: 0.08rem !important; }
+  body.print-mode-simplified ul li,
+  body.print-mode-simplified .curriculum-bullets li {
+    font-size: 8.8pt !important; line-height: 1.22 !important; margin-bottom: 0.08rem !important;
+  }
+  body.print-mode-simplified .sub-timeline li { margin-left: 0 !important; }
+  body.print-mode-simplified .sub-timeline li::before { content: none !important; }
+  body.print-mode-full .resume-card { padding: 0.3rem 0.5rem !important; margin-bottom: 0.2rem !important; }
+  body.print-mode-full .timeline-item { margin-bottom: 0.2rem !important; }
+  body.print-mode-full .curriculum-bullets li { font-size: 8.6pt !important; line-height: 1.2 !important; margin-bottom: 0.05rem !important; }
+}
+@media print {
+  body.print-mode-full .profile-card { padding: 0.28rem 0.55rem !important; margin-bottom: 0.2rem !important; }
+  body.print-mode-full .profile-photo { width: 40px !important; height: 40px !important; }
+  body.print-mode-full .profile-text h1 { font-size: 13.5pt !important; }
+  body.print-mode-full .timeline-title { font-size: 9.2pt !important; }
+  body.print-mode-full .timeline-org { font-size: 8.4pt !important; }
+  body.print-mode-full .timeline-period { font-size: 8pt !important; margin-bottom: 0.05rem !important; }
+  body.print-mode-full .tech-tags { margin-top: 0.12rem !important; }
+  body.print-mode-full .tech-tag { font-size: 7.2pt !important; padding: 0.02rem 0.22rem !important; }
+  body.print-mode-full .interactive-link-card { padding: 0.16rem 0.4rem !important; margin-bottom: 0.1rem !important; }
+  body.print-mode-full .link-card-desc { font-size: 8.3pt !important; line-height: 1.18 !important; }
+  body.print-mode-full .pub-mini-card { padding: 0.1rem 0.3rem !important; }
+  body.print-mode-full .section-header { margin-bottom: 0.1rem !important; }
+}
+@media print {
+  body.print-mode-full { font-size: 8.5pt; }
+  body.print-mode-full .summary { font-size: 8.7pt; line-height: 1.22; }
+  body.print-mode-full .curriculum-bullets li { font-size: 8.4pt !important; line-height: 1.17 !important; }
+  body.print-mode-full .timeline-item { break-inside: auto; page-break-inside: auto; }
+  body.print-mode-full .interactive-cards-grid { gap: 0.14rem !important; }
+  body.print-mode-full .link-card-title { font-size: 8.8pt !important; }
+  body.print-mode-full .subcard-desc { font-size: 8.4pt !important; }
+  body.print-mode-full .sub-timeline li { font-size: 8.4pt !important; margin-bottom: 0.12rem !important; }
+}
+
+/* Headline language: CSS-driven so print/no-JS never shows PT+EN together */
+html[lang="pt-BR"] .role-subtitle .text-en { display: none; }
+html[lang="en"] .role-subtitle .text-pt { display: none; }
+
+@media print {
+  /* Headline: only the active language, regardless of JS inline styles */
+  html[lang="pt-BR"] .role-subtitle .text-en { display: none !important; }
+  html[lang="pt-BR"] .role-subtitle .text-pt { display: inline !important; }
+  html[lang="en"] .role-subtitle .text-pt { display: none !important; }
+  html[lang="en"] .role-subtitle .text-en { display: inline !important; }
+
+  /* More air between sections */
+  body.print-mode-simplified .resume-card { margin-bottom: 0.52rem !important; }
+  body.print-mode-simplified .section-header { margin-bottom: 0.22rem !important; }
+  body.print-mode-full .resume-card { margin-bottom: 0.36rem !important; }
+  body.print-mode-full .section-header { margin-bottom: 0.18rem !important; }
+
+  /* Certifications: tighter (grid gap + card margin were stacking) */
+  .interactive-cards-grid { gap: 0.1rem !important; margin-top: 0.1rem !important; }
+  body.print-mode-simplified .interactive-cards-grid { gap: 0.08rem !important; margin-top: 0.08rem !important; }
+  body.print-mode-simplified .interactive-link-card { margin: 0 0 0.06rem 0.6rem !important; }
+  body.print-mode-full .interactive-cards-grid { gap: 0.1rem !important; margin-top: 0.1rem !important; }
+  body.print-mode-full .interactive-link-card { margin-bottom: 0.04rem !important; }
+  body.print-mode-simplified .language-item { margin-bottom: 0.1rem !important; }
+
+  /* Project title on one line: block flow instead of flex shrink/wrap */
+  .subcard-header, .subcard-heading { display: block !important; }
+  .subcard-title { display: inline !important; white-space: nowrap !important; margin: 0 !important; }
+  .subcard-title a { display: inline !important; white-space: nowrap !important; }
+  .subcard-sep, .subcard-org { display: inline !important; white-space: nowrap !important; }
+}
+
+@media print {
+  body.print-mode-simplified .resume-card { margin-bottom: 0.65rem !important; }
+  body.print-mode-full .resume-card { margin-bottom: 0.5rem !important; }
+  .link-card-title { margin: 0 !important; }
+  .link-card-org { margin-top: 0 !important; }
+  body.print-mode-simplified .interactive-link-card { margin-bottom: 0.02rem !important; }
+  body.print-mode-simplified .interactive-cards-grid { gap: 0.3rem !important; }
+}
+
+@media print {
+  body.print-mode-simplified .interactive-cards-grid { display: block !important; }
+  body.print-mode-simplified .interactive-link-card { display: block !important; margin: 0 0 0.32rem 0.6rem !important; padding: 0 !important; }
+  body.print-mode-simplified .link-card-title { line-height: 1.2 !important; }
+  body.print-mode-simplified .link-card-org { line-height: 1.2 !important; }
+}
+
+/* Print: phone one line, contact card right padding, balanced page margins */
+@page { margin: 10mm 9mm 8mm 9mm; }
+@media print {
+  .contact-pill, .contact-pill span { white-space: nowrap !important; }
+  .contact-pill { flex: 0 0 auto !important; }
+  body.print-mode-full .contact-pill { padding: 0.08rem 0.55rem 0.08rem 0.35rem !important; }
+  body.print-mode-full .contact-links-grid { gap: 0.3rem 0.45rem !important; padding-right: 0.35rem !important; box-sizing: border-box !important; }
+  body.print-mode-full .profile-card { padding-right: 0.85rem !important; box-sizing: border-box !important; }
+}
+@media print { body.print-mode-full .resume-card { margin-bottom: 0.42rem !important; } }
